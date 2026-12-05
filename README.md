@@ -4,7 +4,7 @@
 
 A small Python CLI for previewing personalized, consent-based SMS campaigns and deliberately submitting them to **SMS Gateway for Android**. Dry Run is the default. Gateway acceptance is **not carrier delivery**.
 
-[Product website and OS-specific Quick Start](https://alirezabelal.github.io/batch-sms-campaign-automation/) · [Android requirements](#android-gateway-requirements) · [Input and consent](#input-and-permission-to-send) · [Authorization](#optional-live-execution-restricted-and-explicit) · [Safe reruns](#safe-reruns-and-local-journal)
+[Product website and OS-specific Quick Start](https://alirezabelal.ir/batch-sms-campaign-automation/) · [Android requirements](#android-gateway-requirements) · [Input and consent](#input-and-permission-to-send) · [Authorization](#optional-live-execution-restricted-and-explicit) · [Safe reruns](#safe-reruns-and-local-journal)
 
 ## Android gateway requirements
 
@@ -199,11 +199,11 @@ No environment file or credentials are needed for this demonstration. Live conta
 
 ## Product website and optional browser Dry Run
 
-[Open the product and installation guide](https://alirezabelal.github.io/batch-sms-campaign-automation/)
+[Open the product and installation guide](https://alirezabelal.ir/batch-sms-campaign-automation/)
 
 The browser-local dry run demonstrates personalization, consent checks, opt-outs, duplicate suppression, validation, and an illustrative planning estimate. It accepts no phone-number column and cannot connect to an SMS gateway or send messages.
 
-The secondary [Campaign Lab](https://alirezabelal.github.io/batch-sms-campaign-automation/#simulator)
+The secondary [Campaign Lab](https://alirezabelal.ir/batch-sms-campaign-automation/#simulator)
 uses fictional identity fields `id, first_name, course, consent, opt_out` and
 `{{first_name}}` / `{{course}}` tokens. Its schema and engine are not interchangeable
 with Python's consent metadata and `{name}` template. Any missing-consent or
